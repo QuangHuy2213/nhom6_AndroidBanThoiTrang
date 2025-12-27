@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Cửa Hàng Thời Trang</string>
+    
+    <!-- Admin Panel -->
+    <string name="admin_panel">Bảng Quản Trị</string>
+    <string name="admin_subtitle">Quản lý Danh mục &amp; Sản phẩm</string>
+    <string name="logout">Đăng xuất</string>
+    
+    <!-- Tabs -->
+    <string name="tab_categories">Danh mục</string>
+    <string name="tab_products">Sản phẩm</string>
+    <string name="tab_users">Người dùng</string>
+    <string name="tab_orders">Đơn hàng</string>
+    <string name="tab_statistics">Thống kê</string>
+    
+    <!-- Dialog Titles -->
+    <string name="add_category">Thêm Danh mục</string>
+    <string name="edit_category">Sửa Danh mục</string>
+    <string name="add_product">Thêm Sản phẩm</string>
+    <string name="edit_product">Sửa Sản phẩm</string>
+    
+    <!-- Form Fields -->
+    <string name="category_name">Tên danh mục</string>
+    <string name="category_image_url">URL hình ảnh (tùy chọn)</string>
+    <string name="product_name">Tên sản phẩm</string>
+    <string name="product_description">Mô tả</string>
+    <string name="product_price">Giá (VND)</string>
+    <string name="product_quantity">Số lượng</string>
+    <string name="product_category">Danh mục</string>
+    <string name="product_image_url">URL hình ảnh (tùy chọn)</string>
+    
+    <!-- Buttons -->
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="edit">Sửa</string>
+    <string name="delete">Xóa</string>
+    <string name="add">Thêm</string>
+    
+    <!-- Messages -->
+    <string name="confirm_delete">Bạn có chắc chắn muốn xóa?</string>
+    <string name="delete_success">Xóa thành công!</string>
+    <string name="save_success">Lưu thành công!</string>
+    <string name="error_required_field">Vui lòng điền đầy đủ thông tin</string>
+    <string name="error_invalid_price">Giá không hợp lệ</string>
+    <string name="error_invalid_quantity">Số lượng không hợp lệ</string>
+    
+    <!-- Product Info -->
+    <string name="product_id">ID: %1$d</string>
+    <string name="product_price_format">%1$s VND</string>
+    <string name="product_quantity_format">Số lượng: %1$d</string>
+    <string name="product_sold_format">Đã bán: %1$d</string>
+    
+    <!-- Category Info -->
+    <string name="category_id">ID: %1$d</string>
+    
+    <!-- Image Picker -->
+    <string name="select_image">Chọn ảnh</string>
+    <string name="take_photo">Chụp ảnh</string>
+    <string name="image_preview">Xem trước ảnh</string>
+    
+    <!-- Edit Dialog Titles -->
+    <string name="edit_user">Thêm thông tin người dùng</string>
+    <string name="edit_order">Sửa đơn hàng</string>
+    
+    <!-- User Fields -->
+    <string name="user_name">Tên người dùng</string>
+    <string name="user_email">Email</string>
+    <string name="user_phone">Số điện thoại</string>
+    <string name="user_address">Địa chỉ</string>
+    <string name="user_role">Vai trò</string>
+    <string name="user_avatar">Ảnh đại diện</string>
+    
+    <!-- Order Fields -->
+    <string name="order_id">Mã đơn hàng</string>
+    <string name="customer_name">Tên khách hàng</string>
+    <string name="customer_phone">Số điện thoại</string>
+    <string name="delivery_address">Địa chỉ giao hàng</string>
+    <string name="order_total">Tổng tiền</string>
+    <string name="order_date">Ngày đặt hàng</string>
+    <string name="order_notes">Ghi chú</string>
+    <string name="order_status">Trạng thái đơn hàng</string>
+    
+    <!-- Order Status -->
+    <string name="status_pending">Đang xử lý</string>
+    <string name="status_confirmed">Đã xác nhận</string>
+    <string name="status_shipped">Đã giao hàng</string>
+    <string name="status_delivered">Đã nhận hàng</string>
+    
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
